@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "google",
+    "apple",
+    "x",
+    "email"
+  ],
+  "headline": "Welcome to Realm Control",
+  "subtitle": "Sign in to manage Innovative Realm Media",
+  "style": {
+    "mode": "dark",
+    "accentColor": "#B6FF47",
+    "backgroundColor": "#050605",
+    "panelColor": "#101510",
+    "textColor": "#F4F5EF",
+    "fontFamily": "Manrope, sans-serif",
+    "borderRadius": 8
+  }
+}

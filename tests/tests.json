@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Secure admin sign-in and role protection",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "AppDeploy authentication restoration",
+      "admin and owner role authorization",
+      "anonymous and non-admin access denial"
+    ],
+    "description": "Verifies the protected dashboard requires an authenticated user with an authorised role.",
+    "steps": [
+      "Open the Admin link while signed out",
+      "Complete AppDeploy sign-in",
+      "Verify an authorised admin can load the dashboard and an unauthorised visitor cannot access admin data"
+    ],
+    "expected": "Only an authenticated user with an admin or owner role can load the dashboard and protected content."
+  },
+  {
+    "name": "Create and manage website content",
+    "viewport": "desktop",
+    "covers": [
+      "database content creation and reading",
+      "page-section placement",
+      "announcement publishing and expiry scheduling",
+      "content update and deletion persistence"
+    ],
+    "description": "Verifies page blocks and announcements can be created, published, edited and deleted durably.",
+    "steps": [
+      "Create and publish a page content block",
+      "Create a news announcement with publish and expiry dates",
+      "Edit the announcement and refresh the page",
+      "Delete the page block"
+    ],
+    "expected": "Published content appears on the selected page or Updates section, edits persist after refresh, and deleted items are removed."
+  },
+  {
+    "name": "Upload media and save social settings",
+    "viewport": "desktop",
+    "covers": [
+      "persistent media storage",
+      "image and video URL reuse",
+      "Instagram and contact settings persistence"
+    ],
+    "description": "Verifies an administrator can upload media and save social and contact destinations.",
+    "steps": [
+      "Upload a supported image to the media library",
+      "Save an Instagram profile URL and contact details",
+      "Refresh the public website"
+    ],
+    "expected": "The uploaded media is stored and the public Instagram and contact settings reflect saved values."
+  },
+  {
+    "name": "Use admin dashboard on mobile",
+    "viewport": "mobile",
+    "covers": [
+      "responsive admin navigation",
+      "mobile content editor"
+    ],
+    "description": "Verifies admin navigation and content editing remain usable on a phone-sized viewport.",
+    "steps": [
+      "Open the admin dashboard on a mobile viewport",
+      "Navigate to News and offers",
+      "Create and save a draft update"
+    ],
+    "expected": "Navigation and editor controls remain usable and the draft is saved."
+  },
+  {
+    "name": "Owner invites the requested administrator",
+    "viewport": "desktop",
+    "covers": [
+      "owner-only team management",
+      "role invitation delivery",
+      "team member roster"
+    ],
+    "description": "Verifies the app owner can invite the requested administrator email.",
+    "steps": [
+      "Sign in with the AppDeploy app-owner account",
+      "Open Admin access and invite innovativerealm01@gmail.com as Administrator",
+      "Verify an invitation is sent or a join link is provided"
+    ],
+    "expected": "The owner can create the administrator invitation and the invited account can accept it."
+  }
+]
